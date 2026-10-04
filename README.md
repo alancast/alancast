@@ -50,7 +50,7 @@ Check my 2026 commit heatmap 🙂
 
 ![alancast's Top Languages](https://github-stats-extended-taupe.vercel.app/api/top-langs/?username=alancast&theme=radical&show_icons=true&hide_border=true&layout=compact)
 
-![Visitor Count](https://komarev.com/ghpvc/?username=alancast&label=Page+views&abbreviated=true)
+![Visitor Count](https://hits.sh/github.com/alancast.svg?label=Page%20views&extraCount=1300)
 
 ## 🏈 Sports Interest Chart
 
